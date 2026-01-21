@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+disallow: /assets/
+disallow: /es/assets/
+disallow: /pt/assets/
